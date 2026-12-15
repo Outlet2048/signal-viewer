@@ -23,6 +23,24 @@ It asks for your export folder, then serves a small local website (bound to
 Exported files are written to `signal-html-exports/` next to your export
 folder.
 
+## Quick start
+
+1. Export your chats in Signal: **Settings → Chats → Export chat history →
+   Export with media**, and save the folder somewhere (e.g. `Downloads`).
+2. Download `signal_chat_exporter.py` from this repository.
+3. Run it:
+
+   ```bash
+   python3 signal_chat_exporter.py ~/Downloads/signal-export-2026-01-15
+   ```
+
+   (No path? It will ask for the folder.)
+4. Your browser opens at `http://127.0.0.1:8237` — click a chat to read it.
+5. Inside a chat, use one of the two **Export** buttons at the top to save a
+   standalone HTML file (with a `_media/` folder, or fully self-contained).
+
+That's it — no install step; Python 3.8+ is the only requirement.
+
 ## Requirements
 
 - Python 3.8+ (standard library only)
